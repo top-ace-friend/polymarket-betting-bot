@@ -7,13 +7,11 @@ const orderHistorySchema = new Schema(
       type: Schema.Types.ObjectId,
       ref: 'Bot',
       required: true,
-      index: true,
     },
     userId: {
       type: Schema.Types.ObjectId,
       ref: 'User',
       required: true,
-      index: true,
     },
     status: {
       type: String,
@@ -26,7 +24,6 @@ const orderHistorySchema = new Schema(
     transactionHash: {
       type: String,
       required: true,
-      index: true,
     },
     blockNumber: {
       type: Number,
